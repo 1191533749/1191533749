@@ -20,9 +20,11 @@
 
 <img align="right" width="380" src="https://github.com/user-attachments/assets/82ffdf0d-0ae7-4402-b62c-ffa9dca49e4e" alt="悠悠音乐" />
 
-Electron 33 + React + TypeScript，播放交给 mpv。账号是自己做的：邮箱验证码登录，收藏、歌单、昵称、头像多设备同步，网易云和 QQ 只当音源账号按需绑定。
+Windows 端是 Electron 33 + React + TypeScript，播放交给 mpv；iOS 端是原生 SwiftUI + AVPlayer。账号是自己做的：邮箱验证码登录，收藏、歌单、昵称、头像多设备同步，网易云和 QQ 只当音源账号按需绑定。
 
-播放器、歌单、专辑、歌手、每日推荐、私人漫游、桌面歌词、全屏播放页、一起听、下载、搜索联想、倍速，都在里面。当前版本 v0.6.0。
+播放器、歌单、专辑、歌手、每日推荐、私人漫游、桌面歌词、全屏播放页、一起听、下载、搜索联想、倍速，都在里面。Windows 端当前版本 v0.6.0。
+
+iOS 端在同一个仓库的 `ios/` 目录：SwiftUI 原生实现，支持 iOS 16+，锁屏与控制中心媒体控制、十段均衡器音效、三种播放模式、下载（含封面歌词）；未签名 IPA 由 GitHub Actions 构建，官网和 Release 都能下载。当前版本 v5.2.1。
 
 当初花时间比较多的几处：
 
@@ -34,14 +36,9 @@ Electron 33 + React + TypeScript，播放交给 mpv。账号是自己做的：�
 - 更新从自建镜像、GitHub、官网依次降级，便携版自替换
 
 [![源码](https://img.shields.io/badge/源码-youyou--music-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1191533749/youyou-music)
-[![下载](https://img.shields.io/badge/下载-最新版-ff6a3d?style=flat-square&logo=github&logoColor=white)](https://github.com/1191533749/youyou-music/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-最新版-ff6a3d?style=flat-square&logo=windows&logoColor=white)](https://github.com/1191533749/youyou-music/releases/latest)
+[![iOS](https://img.shields.io/badge/iOS-v5.2.1-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/1191533749/youyou-music/releases/tag/ios-5.2.1)
 [![官网](https://img.shields.io/badge/官网-yy.ytw.asia-3b82f6?style=flat-square&logo=googlechrome&logoColor=white)](https://yy.ytw.asia)
-
-## 另外两个
-
-**[优淘](https://github.com/1191533749/YoutaoAdmin)** —— 优淘解锁商店的 iOS 后台管理端，SwiftUI 写的。服务端在云端把 IPA 编译成未签名包再下发安装。
-
-**[微信黑名单管理系统](https://github.com/1191533749/-)** —— PHP，移动端优先。模块分类、图片视频上传、多用户权限隔离，给实际运营在用。
 
 ## 技术栈
 
